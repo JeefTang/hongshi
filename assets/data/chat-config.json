@@ -1,5 +1,5 @@
 {
-  "endpoint": "https://episodes-constitutes-fri-scientist.trycloudflare.com",
-  "updated": "2026-12-13T22:35+0800",
+  "endpoint": "https://sperm-rio-experiments-liabilities.trycloudflare.com",
+  "updated": "2026-12-15T00:04+0800",
   "note": "Layer-2 LLM endpoint. Empty = knowledge base only. Filled by scripts/chat_tunnel_sync.sh when the box relay is up."
 }
