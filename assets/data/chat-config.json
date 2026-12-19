@@ -1,5 +1,5 @@
 {
-  "endpoint": "https://parental-closest-glasgow-biographies.trycloudflare.com",
-  "updated": "2026-12-19T10:42+0800",
+  "endpoint": "https://thy-circle-hardware-technologies.trycloudflare.com",
+  "updated": "2026-12-19T16:48+0800",
   "note": "Layer-2 LLM endpoint. Empty = knowledge base only. Filled by scripts/chat_tunnel_sync.sh when the box relay is up."
 }
