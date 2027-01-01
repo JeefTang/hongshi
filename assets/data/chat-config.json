@@ -1,5 +1,5 @@
 {
-  "endpoint": "https://designing-organizational-doctors-stage.trycloudflare.com",
-  "updated": "2027-01-01T21:20+0800",
+  "endpoint": "https://protective-moscow-reforms-hawk.trycloudflare.com",
+  "updated": "2027-01-01T23:32+0800",
   "note": "Layer-2 LLM endpoint. Empty = knowledge base only. Filled by scripts/chat_tunnel_sync.sh when the box relay is up."
 }
